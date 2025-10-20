@@ -1,0 +1,51 @@
+/************** MOBIL MENU *****************/
+@media (max-width: 840px) {
+}
+
+header {
+  max-width: 1200px;
+  margin-inline: auto;
+}
+.grid_header {
+  display: grid;
+  grid-template-rows: 2fr 1fr 1fr;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+main {
+  max-width: 1200px;
+  margin-inline: auto;
+}
+img {
+  width: 100%;
+  height: auto;
+}
+
+/************** GRIDS *****************/
+/********* FORSIDE ************/
+@media (min-width: 800px) {
+  .grid_2-3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+/********* LYD ************/
+@media (min-width: 800px) {
+  .grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+/********* KAMERA ************/
+.grid_karousel {
+  overflow-x: auto;
+  display: flex;
+}
+.box {
+  padding: 0.5rem;
+  flex-basis: 65%;
+  flex-shrink: 0;
+  gap: 0.5rem;
+}
+/********* TIPS & TRICKS ************/

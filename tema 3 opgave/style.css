@@ -1,0 +1,227 @@
+/****************** RESET ******************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/****************** FONTS ******************/
+.jersey-25-regular {
+  font-family: "Jersey 25", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+/****************** HEADER ******************/
+header {
+  position: sticky;
+  top: 0;
+  display: grid;
+  grid-template-columns: 65px 1fr;
+  align-items: center;
+  padding: 0;
+  background-color: #d4d3d3;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+}
+.logo {
+  grid-row: span 2;
+}
+.logo img {
+  width: 65px;
+  height: auto;
+  border: none;
+}
+.menu {
+  display: flex;
+  justify-content: flex-end;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  margin-right: 10rem;
+}
+.menu-top {
+  background-color: grey;
+  align-self: stretch;
+  padding-inline: 5%;
+  box-shadow: #333333;
+}
+
+.menu li {
+  margin-right: 20px;
+}
+.menu li:last-child {
+  margin-right: 0;
+}
+.menu a {
+  display: block;
+  font-family: "JetBrains Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 15px;
+  padding: 10px;
+  color: #333333;
+  text-decoration: none;
+  transition: color 0.3s;
+  text-align: end;
+}
+.menu a:hover {
+  color: #8660e6;
+}
+.knap {
+  display: inline-block;
+  font-family: "JetBrains Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 15px;
+  margin-left: 1rem;
+  background-color: #4fa1ff;
+  border-radius: 10px;
+  padding: 1rem;
+  transition: color 0.3s;
+  margin-left: 30px;
+}
+.knap:hover {
+  color: #da45ff;
+}
+
+.burger {
+  width: 30px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.burger .line {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background-color: #333333;
+  margin-bottom: 5px;
+  transition: 0.2s linear;
+}
+.burger {
+  display: none;
+}
+@media screen and (max-width: 800px) {
+  .menu {
+    display: none;
+  }
+  .burger {
+    display: block;
+    background-color: transparent;
+    border: 0;
+    margin-left: auto;
+  }
+  .burger.active .line:nth-child(1) {
+    transform: rotate(45deg) translate(5px, 5px);
+    transition: 0.2s linear;
+  }
+
+  .burger.active .line:nth-child(2) {
+    opacity: 0;
+    transition: 0.15s linear;
+  }
+
+  .burger.active .line:nth-child(3) {
+    transform: rotate(-45deg) translate(5px, -5px);
+    transition: 0.2s linear;
+  }
+
+  nav.active .menu {
+    display: block;
+    background-color: #ffffff;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    width: 100%;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+    z-index: 1;
+  }
+
+  nav.active .menu li {
+    margin: 10px 20px;
+  }
+
+  nav.active .menu a {
+    font-size: 24px;
+  }
+}
+/****************** TEXT ******************/
+h1 {
+  font-family: "Jersey 25", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  margin-left: 1rem;
+  font-size: 45px;
+  padding-top: 10px;
+}
+h2 {
+  font-family: "Jersey 25", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  margin-left: 1rem;
+  font-size: 35px;
+}
+h3 {
+  font-family: "Jersey 25", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  margin-left: 1rem;
+  font-size: 25px;
+}
+h4 {
+  font-family: "Jersey 25", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 25px;
+  text-align: start;
+  margin-top: 0.3rem;
+}
+p {
+  font-family: "JetBrains Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  margin-left: 1rem;
+  margin-right: 0.5rem;
+}
+p.beskrivelse {
+  margin-top: 0.5rem;
+  text-align: center;
+  font-style: italic;
+  margin-bottom: 0.5rem;
+}
+
+ul {
+  margin-left: 2rem;
+  font-family: "JetBrains Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+li {
+  font-family: "JetBrains Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  margin-left: 1.5rem;
+  margin-top: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+/****************** IMAGES ******************/
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border: 2px solid black;
+  padding-bottom: 2px;
+}
+
+/****************** DESKTOP ******************/
+@media (min-width: 800px) {
+  .logo img {
+    width: 68px;
+    height: auto;
+    border: none;
+  }
+}
